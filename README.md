@@ -10,7 +10,7 @@
 
 # ChaosToolkit / 卡厄思 MOD 工具箱
 
-## 1.3.2 · 批量安装可跳过问题 MOD / Skip failed MODs in batch installation
+## 1.3.3 · 同步国际服客户端 build 196 / Global client build 196
 
 批量安装会列出未通过检查的 MOD 和原因，可跳过后继续。热更后更新支持预览容量适配候选，并按 MOD 确认或跳过。成功导入制作包后直接切到「我的 MOD」。
 
@@ -56,12 +56,12 @@ If this tool helps you, optional support is appreciated. All available features 
 
 This repository distributes **binaries and documentation only; application implementation sources are not public**. It is not an open-source project. Use it for learning, research, and technical exchange only where authorized and permitted by applicable terms.
 
-- **[📦 下载 ChaosToolkit v1.3.2 / Download for Windows x64](https://github.com/gamechao/ChaosToolkit/releases/download/v1.3.2/ChaosToolkit-1.3.2-win-x64.zip)**
-- [查看发行版 / View release](https://github.com/gamechao/ChaosToolkit/releases/tag/v1.3.2) · [SHA-256 校验和 / Checksums](https://github.com/gamechao/ChaosToolkit/releases/download/v1.3.2/SHA256SUMS.txt)
+- **[📦 下载 ChaosToolkit v1.3.3 / Download for Windows x64](https://github.com/gamechao/ChaosToolkit/releases/download/v1.3.3/ChaosToolkit-1.3.3-win-x64.zip)**
+- [查看发行版 / View release](https://github.com/gamechao/ChaosToolkit/releases/tag/v1.3.3) · [SHA-256 校验和 / Checksums](https://github.com/gamechao/ChaosToolkit/releases/download/v1.3.3/SHA256SUMS.txt)
 - [ComfyUI BDX 图集节点 / Companion nodes: BrowndustAtalasNode.zip](https://github.com/gamechao/ChaosToolkit/releases/download/v1.2.3/BrowndustAtalasNode.zip)
 - [使用许可 / Binary license](LICENSE.txt) · [免责声明 / Disclaimer](DISCLAIMER.md) · [第三方声明 / Third-party notices](THIRD_PARTY_NOTICES.md) · [隐私与数据 / Privacy](PRIVACY.md)
 
-**当前版本 / Current version: 1.3.2** · **国际服 / Global client only** · Windows 10/11 x64 · `Start.cmd`
+**当前版本 / Current version: 1.3.3** · **国际服 / Global client only** · Windows 10/11 x64 · `Start.cmd`
 
 ### 🎬 视频教程 / Video tutorial
 
@@ -77,9 +77,9 @@ Chinese walkthrough on Bilibili: see the tool in action and the Mod results. For
 
 English walkthrough: follow the tool operations and Mod creation workflow. For the Global client only.
 
-v1.3.2 支持跳过批量安装失败项、逐个预览和确认热更容量候选，并简化导入结果提示。完整变化见[更新日志](RELEASE_NOTES.md)。
+v1.3.3 已核对国际服客户端 build 196 的资源，同步后更新 MOD 会显示处理进度，并提示可疑的 Alpha 预乘问题。完整变化见[更新日志](RELEASE_NOTES.md)。
 
-v1.3.2 adds skip-and-continue batch installation, per-MOD capacity review after game updates, and a simpler import result flow. See [release notes](RELEASE_NOTES.md).
+v1.3.3 has been checked against Global client build 196, shows progress when updating MODs after a game patch, and flags potential premultiplied-alpha mismatches. See [release notes](RELEASE_NOTES.md).
 
 > 点击下面的功能标题即可展开或收起。首次使用建议先完成一个资源的预览与制作副本检查，再生成或安装补丁。
 >
@@ -99,7 +99,7 @@ v1.3.2 adds skip-and-continue batch installation, per-MOD capacity review after 
 ### 安装 / Installation
 
 1. **确认使用国际服客户端；国服请勿使用。** / **Confirm you have the Global client. Do not use the China server client.**
-2. 取得完整的 `ChaosToolkit-1.3.2-win-x64.zip` 与 `SHA256SUMS.txt`，核对 SHA-256。 / Obtain the complete ZIP and checksum file, then verify SHA-256.
+2. 取得完整的 `ChaosToolkit-1.3.3-win-x64.zip` 与 `SHA256SUMS.txt`，核对 SHA-256。 / Obtain the complete ZIP and checksum file, then verify SHA-256.
 3. 解压到可写的独立目录，不要放进游戏目录，也不要在压缩包中直接运行。 / Extract into a separate writable folder outside the game directory. Do not run inside the archive.
 4. 双击 **`Start.cmd`**，保留所有文件夹与启动文件。包内自带 Python 3.14 与 .NET 8 Windows Desktop 运行时，无需安装开发环境。 / Double-click **`Start.cmd`** and keep the complete folder structure. Python 3.14 and .NET 8 Windows Desktop runtimes are bundled; no development environment is required.
 5. 选择自己的**国际服游戏安装目录**及独立 **MOD 制作目录**，两者不要相互包含。 / Select your **Global game installation** and a separate **Mod workspace**. Neither folder should contain the other.
@@ -108,7 +108,7 @@ v1.3.2 adds skip-and-continue batch installation, per-MOD capacity review after 
 ### 目录结构 / Folder layout
 
 ```text
-ChaosToolkit-1.3.2-win-x64/
+ChaosToolkit-1.3.3-win-x64/
 ├─ Start.cmd                 # 启动入口 / Launcher
 ├─ Start.ps1                 # 启动脚本 / Launch script
 ├─ app/                      # 程序与引擎 / Application and engine
